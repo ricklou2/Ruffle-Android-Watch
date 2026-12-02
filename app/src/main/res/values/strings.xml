@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Ruffle</string>
+    <string name="logo_description">Ruffle Logo</string>
+    <string name="open_file">Open File</string>
+    <string name="permission_rationale">All-files access is needed to browse local SWF files. The app still runs without it; you can play by opening or sharing a SWF.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="file_browser">File Browser</string>
+    <string name="parent_folder">Up</string>
+    <string name="empty_folder">Empty folder</string>
+    <string name="menu">Menu</string>
+    <string name="keyboard">Keyboard</string>
+    <string name="close">Close</string>
+</resources>

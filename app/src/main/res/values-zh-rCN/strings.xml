@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Ruffle</string>
+    <string name="logo_description">Ruffle 标志</string>
+    <string name="open_file">打开文件</string>
+    <string name="permission_rationale">浏览本地 SWF 文件需要“所有文件访问”权限。未授权也能正常进入应用，可通过打开或分享 SWF 文件来播放。</string>
+    <string name="grant_permission">授予权限</string>
+    <string name="file_browser">文件浏览器</string>
+    <string name="parent_folder">上一级</string>
+    <string name="empty_folder">空文件夹</string>
+    <string name="menu">菜单</string>
+    <string name="keyboard">键盘</string>
+    <string name="close">关闭</string>
+</resources>
