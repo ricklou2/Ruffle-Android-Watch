@@ -45,6 +45,20 @@ The fix, applied through Cargo's `[patch.crates-io]`, uses locally vendored copi
 - ABI: `armeabi-v7a` only (32-bit ARM)
 - minSdk 26, targetSdk 34
 
+### If file access cannot be granted
+
+If you cannot grant file access, the grant fails, or the permission is lost again later (some Wear OS ROMs reset it periodically), run the following commands through `adb shell`:
+
+```bash
+adb shell pm disable com.google.android.wearable.frameworkpackagestubs
+adb shell appops set com.ricklou.ruffle.watch 87 allow
+adb shell appops set com.ricklou.ruffle.watch 92 allow
+adb shell appops set com.ricklou.ruffle.watch 59 allow
+adb shell appops set com.ricklou.ruffle.watch 60 allow
+adb shell appops set com.ricklou.ruffle.watch 97 ignore
+adb shell appops set com.ricklou.ruffle.watch 98 ignore
+```
+
 ### Building from source
 
 The full Rust source is included, and all dependencies are vendored under `third_party/` and `vendor/`, so the native library can be rebuilt offline.
@@ -102,6 +116,20 @@ This is an unofficial, modified build and is not affiliated with or endorsed by 
 - ABI：仅 `armeabi-v7a`（32 位 ARM）
 - minSdk 26，targetSdk 34
 
+### 无法授权文件访问时
+
+如果无法授权文件访问、授权失败，或授权后又定时丢失（部分 Wear OS 系统会周期性重置权限），请通过 `adb shell` 执行以下命令：
+
+```bash
+adb shell pm disable com.google.android.wearable.frameworkpackagestubs
+adb shell appops set com.ricklou.ruffle.watch 87 allow
+adb shell appops set com.ricklou.ruffle.watch 92 allow
+adb shell appops set com.ricklou.ruffle.watch 59 allow
+adb shell appops set com.ricklou.ruffle.watch 60 allow
+adb shell appops set com.ricklou.ruffle.watch 97 ignore
+adb shell appops set com.ricklou.ruffle.watch 98 ignore
+```
+
 ### 从源码构建
 
 工程包含完整 Rust 源码，所有依赖均已 vendored 到 `third_party/` 与 `vendor/` 目录，可离线重新编译原生库。
@@ -158,6 +186,20 @@ Ruffle 采用双许可，你可以选择 [MIT 许可证](https://opensource.org/
 - 版本：`1.0.0`（versionCode `1`）
 - ABI：僅 `armeabi-v7a`（32 位元 ARM）
 - minSdk 26，targetSdk 34
+
+### 無法授權檔案存取時
+
+如果無法授權檔案存取、授權失敗，或授權後又定時遺失（部分 Wear OS 系統會週期性重設權限），請透過 `adb shell` 執行下列指令：
+
+```bash
+adb shell pm disable com.google.android.wearable.frameworkpackagestubs
+adb shell appops set com.ricklou.ruffle.watch 87 allow
+adb shell appops set com.ricklou.ruffle.watch 92 allow
+adb shell appops set com.ricklou.ruffle.watch 59 allow
+adb shell appops set com.ricklou.ruffle.watch 60 allow
+adb shell appops set com.ricklou.ruffle.watch 97 ignore
+adb shell appops set com.ricklou.ruffle.watch 98 ignore
+```
 
 ### 從原始碼建置
 
